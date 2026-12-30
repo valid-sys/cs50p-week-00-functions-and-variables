@@ -12,7 +12,7 @@ Practice scripts and problem set solutions covering functions, variables, return
 ## How to Run
 Make sure you have Python 3 installed, then run any script from your terminal:
 ```bash
-python indoor.py
+python3 indoor.py
 ```
 
 ## Example Output
